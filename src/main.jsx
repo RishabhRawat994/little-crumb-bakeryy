@@ -27,7 +27,7 @@ function App() {
       <section className="hero" id="home">
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-line"/> BAKED FRESH, MADE WITH LOVE</div>
-          <h1>A little cake.<br/><em>A lot of happy.</em></h1>
+          <h1>A large cake.<br/><em>A lot of happy.</em></h1>
           <p>Thoughtful, hand-finished cakes for birthdays, big days, and the lovely little moments in between.</p>
           <div className="hero-actions"><a className="button button-dark" href="#cakes">Explore our cakes <ArrowRight size={17}/></a><a className="text-link" href={whatsappLink('Hi! I have a question about a cake order.')} target="_blank" rel="noreferrer">Let’s chat <span>↗</span></a></div>
           <div className="made-note"><span className="note-icon"><Heart size={15} fill="currentColor"/></span><span><strong>Small batches, always</strong><br/>Made fresh just for you</span></div>
